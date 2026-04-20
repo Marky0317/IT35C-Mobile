@@ -1,27 +1,29 @@
-import {IonButton, IonContent, IonHeader, IonPage, IonTitle, IonToolbar, useIonRouter} from "@ionic/react";
-
+import { IonButton, IonContent, IonHeader, IonPage, IonTitle, IonToolbar, useIonRouter } from "@ionic/react";
 const Login: React.FC = () => {
-    const navigation = useIonRouter ();
-
+    const navigation = useIonRouter();
     const doLogin = () => {
-        navigation.push('/app','forward', 'replace');
+        navigation.push('/app', 'forward', 'replace');
     }
-
     return (
 
         <IonPage>
             <IonHeader>
                 <IonToolbar>
-                    <IonTitle>Login</IonTitle>
+                    <IonTitle>
+                        Login
+                    </IonTitle>
                 </IonToolbar>
             </IonHeader>
-            <IonContent className="ion-padding">
-                <IonButton expand="full" onClick={()=> doLogin()}> 
+            <IonContent className="ion-Padding">
+                <IonButton expand="full" onClick={() => doLogin()}>
                     Login
-                    </IonButton>
+                </IonButton>
             </IonContent>
         </IonPage>
-    );
+    )
+
+
+
 };
 
-export default Login; 
+export default Login;

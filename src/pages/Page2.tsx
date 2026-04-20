@@ -1,24 +1,21 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-
-
+import { IonHeader, IonPage, IonTitle, IonToolbar } from "@ionic/react";
 const Page2: React.FC = () => {
-  return (
-    <IonPage>
-      <IonHeader>
-        <IonToolbar>
-          <IonTitle>Blank</IonTitle>
-        </IonToolbar>
-      </IonHeader>
-      <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Blank</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-       
-      </IonContent>
-    </IonPage>
-  );
+
+    return (
+
+        <IonPage>
+            <IonHeader>
+                <IonToolbar>
+                    <IonTitle>
+                        Page2
+                    </IonTitle>
+                </IonToolbar>
+            </IonHeader>
+        </IonPage>
+    )
+
+
+
 };
 
-export default Page2
+export default Page2;
